@@ -2,6 +2,8 @@
 
 ## Live Preview
 
+### [Youtube Video Demo](https://youtu.be/0gvRTF838IY)
+
 I will create my own copy of the Odin Project's Landing Page Layout. I will use this as an opportunity to see how close I can get to the original while making my own changes to keep it "original".
 
 
