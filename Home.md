@@ -21,6 +21,8 @@ I will create my own copy of the Odin Project's Landing Page Layout. I will use 
 
 ![Screenshot 2023-08-06 at 19-42-42 Technical Documentation Page](https://github.com/webdevkeenan/tech_doc/assets/42125735/1436250f-9c48-4821-9e27-177ec2659fca)
 
+# Project Thoughts
+
 This was a fun project. I used the Firefox Development Tools to get the padding and spacing as close as possible. What amazes me the most about this project is that I was able to quickly learn out how to create the responsive navbar used on this page. I am not just a programmer now. I am a problem solver. I have come along way since I started learning how to code. This project only took 3 hours and 20 minutes to complete. I still remember the days I looked at my code editor for hours and could not figure out what to do.
 
 
