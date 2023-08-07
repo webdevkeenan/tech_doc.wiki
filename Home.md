@@ -19,15 +19,14 @@ I will create my own copy of the Odin Project's Landing Page Layout. I will use 
 
 ## v1.0 [My Version]
 
+![Screenshot 2023-08-06 at 19-42-42 Technical Documentation Page](https://github.com/webdevkeenan/tech_doc/assets/42125735/1436250f-9c48-4821-9e27-177ec2659fca)
+
 This was a fun project. I used the Firefox Development Tools to get the padding and spacing as close as possible. I have come along way since I started learning how to code. This project only took 3 hours and 20 minutes to complete.
 
-[Wakatime Tracker](https://wakatime.com/@684668dc-3e53-4682-992d-ce631c0a1610/projects/grogwqzhby?start=2023-07-31&end=2023-08-06)
+
+## [Wakatime Tracker](https://wakatime.com/@684668dc-3e53-4682-992d-ce631c0a1610/projects/grogwqzhby?start=2023-07-31&end=2023-08-06)
 ![Screenshot from 2023-08-06 20-19-40](https://github.com/webdevkeenan/tech_doc/assets/42125735/374f20e4-9261-4a44-8649-188510d59d7d)
 
-
-
-
-![Screenshot 2023-08-06 at 19-42-42 Technical Documentation Page](https://github.com/webdevkeenan/tech_doc/assets/42125735/1436250f-9c48-4821-9e27-177ec2659fca)
 
 ### Image Credits: 
 
